@@ -1,1 +1,8 @@
-# Osvaldo-Colon
+## Hey 👋, This is Osvaldo Colon
+[![Gmail Badge](https://img.shields.io/badge/-osvaldo.colon5@gmail.com-c14438?style=flat&logo=Gmail&logoColor=white&link=mailto:osvaldo.colon5@gmail.com)](mailto:osvaldo.colon5@gmail.com) 
+[![Linkedin Badge](https://img.shields.io/badge/-linkedin.com/in/osvaldo5612-0072b1?style=flat&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/linkedin.com/in/osvaldo5612/)](https://www.linkedin.com/in/linkedin.com/in/osvaldo5612/) [![Github Badge](https://img.shields.io/badge/-Osva5612-grey?style=flat&logo=github&logoColor=white&link=https://github.com/Osva5612/)](https://www.github.com/Osva5612/) [![Portfolio Badge](https://img.shields.io/badge/portfolio-web-blue?style=flat&link=https://osva5612.github.io/my-portfolio//)](https://osva5612.github.io/my-portfolio//) <p align='left'>I’m Osvaldo Colon, a data science professional with a background in biomedical engineering and leadership science. I develop data-driven solutions that improve performance and efficiency—like predicting video game sales with 85% accuracy, optimizing production metrics by 20%, and reducing data processing time by 30%. I enjoy using Python, pandas, and machine learning to turn complex datasets into actionable insights that drive smarter decisions.</p><p align='left'> You can view my resume <a href='https://docs.google.com/document/d/1Z0zTzSc_BSpHGI_gcXTUUX0JNR9Un-mg47JjW2qsVRo/edit?tab=t.0 ' target=_blank><u>here</u>.</a></p>
+## Some of my Github Stats
+<p align=left> <img src=https://komarev.com/ghpvc/?username=Osva5612 alt=Osva5612 /> </p>
+
+[![Github stats](https://github-readme-stats.vercel.app/api?username=Osva5612&show_icons=true&include_all_commits=true)](https://github.com/Osva5612/github-readme-stats)
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Osva5612&layout=compact)](https://github.com/Osva5612/github-readme-stats)
